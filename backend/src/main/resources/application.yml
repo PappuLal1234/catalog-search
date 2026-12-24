@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: catalog-search
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/catalog}
+
+server:
+  port: 8080
+
+catalog:
+  seed:
+    enabled: true
